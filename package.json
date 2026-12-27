@@ -1,0 +1,34 @@
+{
+  "name": "cron-multitz-collision-cli",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js (ESM) CLI to parse 5-field POSIX cron schedules, preview runs across 5 IANA timezones, and detect same-minute job collisions offline.",
+  "type": "module",
+  "main": "src/index.mjs",
+  "bin": {
+    "cron-multitz-collision-cli": "bin/cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "cron",
+    "posix",
+    "timezone",
+    "scheduler",
+    "collision",
+    "devops",
+    "cli",
+    "zero-dependency"
+  ],
+  "author": "Maicol Ortiz / Universo MAO AI",
+  "license": "MIT",
+  "homepage": "https://tools.universomaoai.com/tools/cronscope-mv3/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/maicolortz/cron-multitz-collision-cli.git"
+  },
+  "dependencies": {}
+}

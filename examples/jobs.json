@@ -1,0 +1,9 @@
+{
+  "windowStartIso": "2026-12-27T00:00:00Z",
+  "windowHours": 24,
+  "jobs": [
+    { "name": "nightly-index", "expression": "15 2 * * *" },
+    { "name": "digest-mailer", "expression": "15 2,14 * * *" },
+    { "name": "metrics-flush", "expression": "*/15 * * * *" }
+  ]
+}
